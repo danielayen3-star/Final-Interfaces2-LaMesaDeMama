@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "fecha": "2026-10-26",
+    "hora": "19:00",
+    "cliente": "Martin López",
+    "comensales": "2",
+    "mesa": "Mesa 05",
+    "estado": "Completado",
+    "celular": "987654321",
+    "notas": ""
+  },
+  {
+    "id": 2,
+    "fecha": "2026-10-26",
+    "hora": "20:00",
+    "cliente": "Karla Ruíz",
+    "comensales": "3",
+    "mesa": "Mesa 02",
+    "estado": "Pendiente",
+    "celular": "912345678",
+    "notas": "Cumpleaños"
+  },
+  {
+    "id": 3,
+    "fecha": "2026-10-26",
+    "hora": "20:30",
+    "cliente": "Carlos Mendoza",
+    "comensales": "2",
+    "mesa": "Mesa 06",
+    "estado": "Pendiente",
+    "celular": "999888777",
+    "notas": ""
+  }
+]

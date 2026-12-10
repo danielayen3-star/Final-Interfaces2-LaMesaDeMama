@@ -1,0 +1,503 @@
+/* ==========================================================================
+   La mesa de mamá - Hoja de estilos centralizada (src/App.css)
+   ========================================================================== */
+
+:root {
+  --color-verde: #263c32;
+  --color-verde-oscuro: #1b2c24;
+  --color-verde-claro: #4a6b5d;
+  --color-dorado: #c49a45;
+  --color-dorado-hover: #b08d4b;
+  --color-dorado-suave: #e3c888;
+  --color-fondo: #fdfbf7;
+  --color-fondo-admin: #faf8f5;
+  --color-crema: #f8f5ee;
+  --color-crema-suave: #fbf9f4;
+  --color-crema-badge: #f2ece1;
+  --color-crema-mesa: #f1ede5;
+  --color-borde-crema: #e5d9c5;
+  --color-borde-card: #e9e3d5;
+  --color-borde-input: #d9d2c5;
+  --color-input-cliente: #f3f5f9;
+  --color-blanco: #ffffff;
+  --color-gris-ocupado: #999999;
+  --color-gris-texto: #888888;
+}
+
+body {
+  background-color: var(--color-fondo);
+}
+
+/* ==========================================================================
+   Layouts y contenedores generales
+   ========================================================================== */
+
+.app-layout-cliente {
+  min-height: 100vh;
+  background-color: var(--color-fondo);
+}
+
+.app-dashboard-admin {
+  min-height: 100vh;
+  background-color: var(--color-fondo-admin);
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Utilidades de tema (Colores, tipografía y botones)
+   ========================================================================== */
+
+.bg-verde {
+  background-color: var(--color-verde) !important;
+  color: var(--color-blanco);
+}
+
+.bg-verde-oscuro {
+  background-color: var(--color-verde);
+}
+
+.bg-crema {
+  background-color: var(--color-crema);
+}
+
+.bg-crema-suave {
+  background-color: var(--color-crema-suave);
+}
+
+.text-verde {
+  color: var(--color-verde) !important;
+}
+
+.text-dorado {
+  color: var(--color-dorado) !important;
+}
+
+.text-dorado-suave {
+  color: var(--color-dorado-suave);
+}
+
+.font-serif-tema {
+  font-family: serif;
+}
+
+.font-serif-italic {
+  font-family: serif;
+  font-style: italic;
+}
+
+.btn-dorado {
+  background-color: var(--color-dorado);
+  color: var(--color-blanco);
+  border: none;
+  font-weight: bold;
+}
+
+.btn-dorado:hover,
+.btn-dorado:focus {
+  background-color: var(--color-dorado-hover);
+  color: var(--color-blanco);
+}
+
+.btn-dorado:disabled {
+  background-color: #e0d5bd;
+  color: var(--color-gris-texto);
+}
+
+.btn-verde {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+  border: none;
+}
+
+.btn-verde:hover,
+.btn-verde:focus {
+  background-color: var(--color-verde-oscuro);
+  color: var(--color-blanco);
+}
+
+.btn-outline-dorado {
+  border: 1px solid var(--color-dorado);
+  color: var(--color-blanco);
+  background-color: transparent;
+}
+
+.btn-outline-dorado:hover {
+  background-color: rgba(196, 154, 69, 0.15);
+  color: var(--color-blanco);
+}
+
+.btn-crema-verde {
+  background-color: var(--color-crema-suave);
+  color: var(--color-verde);
+}
+
+.btn-crema-verde:hover {
+  background-color: var(--color-crema-badge);
+  color: var(--color-verde);
+}
+
+/* ==========================================================================
+   Logo institucional y barras de navegación (NavbarCliente / NavbarAdmin)
+   ========================================================================== */
+
+.brand-circle {
+  width: 45px;
+  height: 45px;
+  background-color: var(--color-verde);
+  font-size: 0.5rem;
+  line-height: 1;
+}
+
+.brand-circle-sub {
+  font-size: 0.3rem;
+}
+
+.brand-line {
+  line-height: 1.1;
+}
+
+.nav-tab-admin {
+  color: var(--color-verde);
+  border: none;
+  background-color: transparent;
+}
+
+.nav-tab-admin:hover {
+  color: var(--color-dorado);
+}
+
+.nav-tab-admin.activa {
+  color: var(--color-dorado);
+}
+
+.btn-salir-admin {
+  border: 1px solid var(--color-dorado);
+  color: var(--color-dorado);
+  background-color: transparent;
+}
+
+.btn-salir-admin:hover {
+  background-color: var(--color-dorado);
+  color: var(--color-blanco);
+}
+
+/* ==========================================================================
+   Pantalla de inicio de sesión (LoginAdmin)
+   ========================================================================== */
+
+.login-card {
+  max-width: 880px;
+  border-radius: 20px;
+  background-color: var(--color-blanco);
+}
+
+.login-brand-panel {
+  background-color: var(--color-verde);
+  min-height: 380px;
+}
+
+.login-title-main {
+  font-family: serif;
+  font-size: 2.4rem;
+}
+
+.login-title-accent {
+  font-family: serif;
+  font-style: italic;
+  color: var(--color-dorado);
+  font-size: 2.5rem;
+}
+
+.login-subtitle {
+  letter-spacing: 4px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+}
+
+.login-input {
+  border: 1px solid var(--color-borde-input);
+}
+
+/* ==========================================================================
+   Vista del cliente (HomeCliente y MesaCard)
+   ========================================================================== */
+
+.hero-lead {
+  max-width: 520px;
+  font-size: 1rem;
+}
+
+.btn-hero-dark {
+  background-color: var(--color-verde-oscuro);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.steps-desc {
+  max-width: 260px;
+}
+
+.wizard-stepper {
+  max-width: 600px;
+}
+
+.wizard-form-card {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde-card);
+}
+
+.cliente-date-input {
+  background-color: var(--color-crema-suave);
+  border: 1.5px solid var(--color-dorado);
+  color: var(--color-verde);
+  border-radius: 10px;
+}
+
+.btn-opcion-cliente {
+  background-color: var(--color-crema-suave);
+  color: #000000;
+  border: 1px solid var(--color-borde-card);
+  font-size: 0.85rem;
+}
+
+.btn-opcion-cliente:hover {
+  border-color: var(--color-dorado);
+}
+
+.btn-opcion-cliente.seleccionado {
+  background-color: var(--color-dorado);
+  color: var(--color-blanco);
+  border-color: var(--color-dorado);
+}
+
+.badge-turno {
+  background-color: var(--color-crema-badge);
+}
+
+.mesas-grid-box {
+  background-color: var(--color-crema-suave);
+  border: 1px solid var(--color-borde-card);
+}
+
+.mesa-card {
+  background-color: var(--color-crema-mesa);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mesa-card.seleccionada {
+  background-color: var(--color-blanco);
+  border: 2px solid var(--color-dorado);
+}
+
+.mesa-card.ocupada {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mesa-badge {
+  background-color: var(--color-dorado);
+}
+
+.mesa-badge.ocupada {
+  background-color: var(--color-gris-ocupado);
+}
+
+.mesa-cap {
+  font-size: 0.75rem;
+}
+
+.mesa-estado {
+  font-size: 0.7rem;
+}
+
+.mesa-estado.disponible {
+  color: var(--color-verde);
+}
+
+.mesa-estado.seleccionada {
+  color: var(--color-dorado);
+}
+
+.mesa-estado.ocupada {
+  color: var(--color-gris-texto);
+}
+
+.cliente-form-input {
+  background-color: var(--color-input-cliente);
+  border: none;
+}
+
+.resumen-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.resumen-nota-pequena {
+  font-size: 0.75rem;
+}
+
+.confirmacion-card {
+  background-color: var(--color-verde);
+  max-width: 550px;
+}
+
+.confirmacion-icono {
+  width: 70px;
+  height: 70px;
+  background-color: var(--color-crema-badge);
+  color: var(--color-dorado);
+  font-size: 2rem;
+}
+
+.confirmacion-etiqueta {
+  font-size: 0.75rem;
+}
+
+.confirmacion-codigo {
+  color: var(--color-dorado);
+  letter-spacing: 1px;
+}
+
+.confirmacion-dato-label {
+  font-size: 0.7rem;
+}
+
+.confirmacion-dato-valor {
+  font-size: 0.75rem;
+}
+
+/* ==========================================================================
+   Panel de administración (DashboardAdmin y ModalReservaManual)
+   ========================================================================== */
+
+.admin-date-input {
+  border: 1px solid var(--color-dorado);
+  color: var(--color-dorado);
+  background-color: transparent;
+  font-weight: bold;
+  width: auto;
+}
+
+.admin-btn-nueva {
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.admin-stat-card {
+  background-color: var(--color-crema);
+  border-radius: 10px;
+}
+
+.admin-table-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-table-head {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+}
+
+.admin-table-head th {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+}
+
+.admin-row-border {
+  border-bottom: 1px solid var(--color-borde-crema);
+}
+
+.btn-estado-reserva {
+  font-size: 0.85rem;
+  min-width: 115px;
+  white-space: nowrap;
+}
+
+.btn-estado-reserva.completado {
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+  border: none;
+}
+
+.btn-estado-reserva.completado:hover {
+  background-color: var(--color-verde-oscuro);
+  color: var(--color-blanco);
+}
+
+.btn-estado-reserva.pendiente {
+  background-color: transparent;
+  color: var(--color-dorado);
+  border: 1px solid var(--color-dorado);
+}
+
+.btn-estado-reserva.pendiente:hover {
+  background-color: var(--color-dorado);
+  color: var(--color-blanco);
+}
+
+.calendario-card {
+  border-radius: 15px;
+  border: 1px solid var(--color-dorado);
+}
+
+.calendario-tabla {
+  min-width: 700px;
+}
+
+.calendario-col-mesa {
+  width: 15%;
+  background-color: transparent !important;
+}
+
+.calendario-mesa-celda {
+  background-color: var(--color-crema) !important;
+  border: 1px solid var(--color-borde-crema);
+  border-radius: 8px 0 0 8px;
+}
+
+.calendario-slot-celda {
+  background-color: var(--color-crema) !important;
+  border-top: 1px solid var(--color-borde-crema);
+  border-bottom: 1px solid var(--color-borde-crema);
+}
+
+.calendario-reserva-bloque {
+  background-color: var(--color-verde-claro);
+  min-height: 45px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  width: 180%;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.calendario-reserva-bloque.completado {
+  background-color: var(--color-dorado);
+}
+
+.calendario-reserva-detalle {
+  font-size: 0.7rem;
+}
+
+.modal-backdrop-custom {
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 1050;
+}
+
+.modal-card-custom {
+  width: 550px;
+  max-width: 95vw;
+  border-radius: 20px;
+  background-color: var(--color-verde);
+  color: var(--color-blanco);
+}
+
+.modal-input-crema {
+  background-color: var(--color-crema);
+  height: 45px;
+}
