@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api/reservas";
+const API_URL = "https://lamesademama-backend.onrender.com/api/reservas";
 
 // Crear nueva reserva (POST)
 export async function crearReservaAPI(nuevaReserva) {
