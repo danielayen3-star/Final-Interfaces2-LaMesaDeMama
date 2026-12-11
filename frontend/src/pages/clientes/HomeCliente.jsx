@@ -127,7 +127,7 @@ function HomeCliente() {
             <p className="text-uppercase small mb-2 text-warning fw-semibold">
               Sabores que reunen
             </p>
-            <h1 className="display-5 display-md-4 fw-bold mb-0">Una mesa.</h1>
+            <h1 className="display-5 display-md-4 fw-bold mb-0">Dos mesas.</h1>
             <h1 className="display-5 display-md-4 mb-4 font-serif-italic text-dorado-suave">
               Mil historias.
             </h1>
