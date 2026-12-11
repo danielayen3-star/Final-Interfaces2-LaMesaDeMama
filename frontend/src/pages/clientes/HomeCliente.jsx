@@ -412,7 +412,7 @@ function HomeCliente() {
                         <input
                           type="text"
                           className="form-control rounded-3 py-2 cliente-form-input"
-                          placeholder="Ej: Pablo Junior Yrureta Echaccaya"
+                          placeholder="Ej: Fernando Lukas Ruiz Herreros"
                           required
                           value={formDatos.nombre}
                           onChange={(e) =>
